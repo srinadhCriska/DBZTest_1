@@ -9,6 +9,7 @@ app.use(express.json());
 const { getAllCharsData } = require("./controller/allChars.controller");
 const { addNewCharCntrl } = require("./controller/addNewChar.controller");
 const { delCharCntrl } = require("./controller/delChar.controller");
+
 //import validation middleware
 
 const { validateNewChar } = require("./validations/validation");
